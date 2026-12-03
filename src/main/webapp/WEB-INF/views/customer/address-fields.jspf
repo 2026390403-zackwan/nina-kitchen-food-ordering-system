@@ -1,0 +1,5 @@
+<label>Street</label><input name="street" required>
+<label>City</label><input name="city" required>
+<label>State</label><input name="state" required>
+<label>Postal code</label><input name="postalCode" required>
+<label>Country</label><input name="country" value="Malaysia" required>
